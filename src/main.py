@@ -4,7 +4,7 @@ from ibapi.client import EClient
 from ibapi.wrapper import EWrapper
 from ibapi.contract import Contract
 
-class Trader(EWrapper, EClient):
+class TradingApp(EWrapper, EClient):
     def __init__(self):
         EClient.__init__(self, self)
         self.data = []
